@@ -39,7 +39,7 @@ works for every client version.
 
 ## The examples
 
-37 programs covering **every one of the 662 `SOURCE`/`BINARY: BREAKING` findings** in the
+38 programs covering **every one of the 684 `SOURCE`/`BINARY: BREAKING` findings** in the
 reports. "Findings" is how many that example is the primary cover for; "Runs" says
 whether it completes against a current server.
 
@@ -82,6 +82,7 @@ whether it completes against a current server.
 | `8.40.4_8.41.4` | [CreatePersonVisibilityRule.java](CreatePersonVisibilityRule.java) | 22 | yes | `class.removed` — `EPersonVisibilityLabelSelection` renamed to `EVisibilityLabelSelection` |
 | `8.42.2_8.43.1` | [ManageWebhookRegistration.java](ManageWebhookRegistration.java) | 29 | yes | `class.removed` — `WebhookRegistration` renamed to `WebhookRegistrationData`, and four `WebhookRegistrationsApi` operations gained `expand` |
 | `8.43.1_8.44.2` | [EditBotTextMessage.java](EditBotTextMessage.java) | 18 | yes | `method.removed` — `text`, `textType` and `quickReplies` moved from `EditMessageData` to `TextEditMessageData` |
+| `8.44.2_8.45.2` | [CreateBotWithThinkingInputMode.java](CreateBotWithThinkingInputMode.java) | 22 | yes | `class.removed` — `EThinkingInputMode` renamed to `EBotTurnInputMode` |
 
 \* the request is accepted, but a current server ignores the `autoOpen` value and
 returns it as `null`.
@@ -108,7 +109,7 @@ be ready for `null`, and code that round-trips data can silently write the `null
 
 ### The ones that do not run
 
-Four of the 37:
+Four of the 38:
 
 * **`GenerateSummaryTryForTemplate`**, **`SearchCannedResponsesByKey`**,
   **`SearchPersonsByLabelName`** — the value each one sends was removed from the set the

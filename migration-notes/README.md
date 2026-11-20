@@ -63,8 +63,9 @@ target: each one is independent and they compose.
 | [8.41.4 → 8.42.2](8.41.4_8.42.2.md) | no | Two polymorphic filter types gained a subtype. |
 | [8.42.2 → 8.43.1](8.42.2_8.43.1.md) | **yes** | The webhook registration model was renamed, and its operations gained `expand`. |
 | [8.43.1 → 8.44.2](8.43.1_8.44.2.md) | **yes** | The text properties of a bot message edit moved to `TextEditMessageData`. |
+| [8.44.2 → 8.45.2](8.44.2_8.45.2.md) | **yes** | The bot thinking input mode enum was renamed to `EBotTurnInputMode`. |
 
-20 of the 47 releases require a change to java code. The remaining 27 are a version bump.
+21 of the 48 releases require a change to java code. The remaining 27 are a version bump.
 
 Each note links to the working examples in [`examples/`](../examples/) that demonstrate
 the break: every one of them compiles against the older client and fails to compile

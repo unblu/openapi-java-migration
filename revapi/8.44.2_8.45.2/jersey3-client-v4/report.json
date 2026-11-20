@@ -1,0 +1,735 @@
+[ {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method com.unblu.webapi.model.v4.ConversationRecordingState com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsGetRecordingState(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method com.unblu.webapi.model.v4.ConversationRecordingState com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsGetRecordingState(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsGetRecordingState"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<com.unblu.webapi.model.v4.ConversationRecordingState> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsGetRecordingStateWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<com.unblu.webapi.model.v4.ConversationRecordingState> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsGetRecordingStateWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsGetRecordingStateWithHttpInfo"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method void com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStartRecording(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method void com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStartRecording(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsStartRecording"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<java.lang.Void> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStartRecordingWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<java.lang.Void> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStartRecordingWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsStartRecordingWithHttpInfo"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method void com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStopRecording(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method void com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStopRecording(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsStopRecording"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.element.nowDeprecated",
+  "old" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<java.lang.Void> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStopRecordingWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "new" : "method com.unblu.webapi.jersey.v4.invoker.ApiResponse<java.lang.Void> com.unblu.webapi.jersey.v4.api.ConversationsApi::conversationsStopRecordingWithHttpInfo(java.lang.String) throws com.unblu.webapi.jersey.v4.invoker.ApiException",
+  "name" : "element now deprecated",
+  "description" : "The element is now deprecated.",
+  "criticality" : "error",
+  "justification" : "A deprecated element is announced for removal, which is what a caller planning an upgrade needs to see.",
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "java.lang.Deprecated"
+  }, {
+    "name" : "annotation",
+    "value" : "@java.lang.Deprecated"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.jersey.v4.api"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.jersey.v4.api.ConversationsApi"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ConversationsApi"
+  }, {
+    "name" : "methodName",
+    "value" : "conversationsStopRecordingWithHttpInfo"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "jersey3-client-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "primary"
+  }, {
+    "name" : "newArchive",
+    "value" : "jersey3-client-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "primary"
+  } ]
+}, {
+  "code" : "java.annotation.attributeValueChanged",
+  "old" : "interface com.unblu.webapi.model.v4.AnalyticsWidgetData",
+  "new" : "interface com.unblu.webapi.model.v4.AnalyticsWidgetData",
+  "name" : "annotation attribute changed",
+  "description" : "Attribute 'value' of annotation 'com.fasterxml.jackson.annotation.JsonSubTypes' changed value from '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = \"AVG_HANDLING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = \"AVG_RESERVATION_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = \"AVG_WAITING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = \"CALLS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = \"COLLABORATION_LAYERS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = \"CONVERSATIONS_ENDED_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = \"MESSAGES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = \"QUEUE_INTERACTION_COUNT\")}' to '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = \"AVG_HANDLING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = \"AVG_RESERVATION_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = \"AVG_WAITING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = \"CALLS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = \"COLLABORATION_LAYERS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = \"CONVERSATIONS_ENDED_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = \"MESSAGES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueEntriesCountAnalyticsWidgetData.class, name = \"QUEUE_ENTRIES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = \"QUEUE_INTERACTION_COUNT\")}'.",
+  "criticality" : "error",
+  "justification" : null,
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "com.fasterxml.jackson.annotation.JsonSubTypes"
+  }, {
+    "name" : "annotation",
+    "value" : "@com.fasterxml.jackson.annotation.JsonSubTypes({@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = \"AVG_HANDLING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = \"AVG_RESERVATION_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = \"AVG_WAITING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = \"CALLS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = \"COLLABORATION_LAYERS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = \"CONVERSATIONS_ENDED_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = \"MESSAGES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueEntriesCountAnalyticsWidgetData.class, name = \"QUEUE_ENTRIES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = \"QUEUE_INTERACTION_COUNT\")})"
+  }, {
+    "name" : "attribute",
+    "value" : "value"
+  }, {
+    "name" : "oldValue",
+    "value" : "{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = \"AVG_HANDLING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = \"AVG_RESERVATION_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = \"AVG_WAITING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = \"CALLS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = \"COLLABORATION_LAYERS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = \"CONVERSATIONS_ENDED_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = \"MESSAGES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = \"QUEUE_INTERACTION_COUNT\")}"
+  }, {
+    "name" : "newValue",
+    "value" : "{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = \"AVG_HANDLING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = \"AVG_RESERVATION_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = \"AVG_WAITING_TIME\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = \"CALLS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = \"COLLABORATION_LAYERS_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = \"CONVERSATIONS_ENDED_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = \"MESSAGES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueEntriesCountAnalyticsWidgetData.class, name = \"QUEUE_ENTRIES_COUNT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = \"QUEUE_INTERACTION_COUNT\")}"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.AnalyticsWidgetData"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "AnalyticsWidgetData"
+  }, {
+    "name" : "elementKind",
+    "value" : "interface"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.returnTypeChanged",
+  "old" : "method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.DialogBotData::getThinkingInputMode()",
+  "new" : "method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.DialogBotData::getThinkingInputMode()",
+  "name" : "return type changed",
+  "description" : "The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : null,
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.DialogBotData"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "DialogBotData"
+  }, {
+    "name" : "methodName",
+    "value" : "getThinkingInputMode"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.parameterTypeChanged",
+  "old" : "parameter void com.unblu.webapi.model.v4.DialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)",
+  "new" : "parameter void com.unblu.webapi.model.v4.DialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)",
+  "name" : "parameter type changed",
+  "description" : "The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : "A changed parameter type means the call no longer compiles.",
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.DialogBotData"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "DialogBotData"
+  }, {
+    "name" : "methodName",
+    "value" : "setThinkingInputMode"
+  }, {
+    "name" : "parameterIndex",
+    "value" : "0"
+  }, {
+    "name" : "elementKind",
+    "value" : "parameter"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.parameterTypeChanged",
+  "old" : "parameter com.unblu.webapi.model.v4.DialogBotData com.unblu.webapi.model.v4.DialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)",
+  "new" : "parameter com.unblu.webapi.model.v4.DialogBotData com.unblu.webapi.model.v4.DialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)",
+  "name" : "parameter type changed",
+  "description" : "The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : "A changed parameter type means the call no longer compiles.",
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.DialogBotData"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "DialogBotData"
+  }, {
+    "name" : "methodName",
+    "value" : "thinkingInputMode"
+  }, {
+    "name" : "parameterIndex",
+    "value" : "0"
+  }, {
+    "name" : "elementKind",
+    "value" : "parameter"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.annotation.attributeValueChanged",
+  "old" : "interface com.unblu.webapi.model.v4.MessageData",
+  "new" : "interface com.unblu.webapi.model.v4.MessageData",
+  "name" : "annotation attribute changed",
+  "description" : "Attribute 'value' of annotation 'com.fasterxml.jackson.annotation.JsonSubTypes' changed value from '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = \"ADAPTIVE_CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = \"APPROVAL_REQUEST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = \"CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = \"FILE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = \"LIST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = \"MULTICHOICE_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = \"QUESTION_ABORTED\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = \"RATING_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = \"RECORDING_AVAILABLE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = \"REPLY\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = \"SYSTEM\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = \"TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = \"TEXT_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = \"WHATS_APP_TEMPLATE\")}' to '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = \"ADAPTIVE_CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = \"APPROVAL_REQUEST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = \"CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = \"FILE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = \"LIST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = \"MULTICHOICE_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = \"QUESTION_ABORTED\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = \"RATING_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = \"RECORDING_AVAILABLE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = \"REPLY\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.StreamingTextMessageData.class, name = \"STREAMING_TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = \"SYSTEM\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = \"TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = \"TEXT_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = \"WHATS_APP_TEMPLATE\")}'.",
+  "criticality" : "error",
+  "justification" : null,
+  "classification" : [ {
+    "compatibility" : "SEMANTIC",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "EQUIVALENT"
+  }, {
+    "compatibility" : "SOURCE",
+    "severity" : "EQUIVALENT"
+  } ],
+  "attachments" : [ {
+    "name" : "annotationType",
+    "value" : "com.fasterxml.jackson.annotation.JsonSubTypes"
+  }, {
+    "name" : "annotation",
+    "value" : "@com.fasterxml.jackson.annotation.JsonSubTypes({@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = \"ADAPTIVE_CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = \"APPROVAL_REQUEST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = \"CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = \"FILE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = \"LIST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = \"MULTICHOICE_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = \"QUESTION_ABORTED\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = \"RATING_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = \"RECORDING_AVAILABLE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = \"REPLY\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.StreamingTextMessageData.class, name = \"STREAMING_TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = \"SYSTEM\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = \"TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = \"TEXT_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = \"WHATS_APP_TEMPLATE\")})"
+  }, {
+    "name" : "attribute",
+    "value" : "value"
+  }, {
+    "name" : "oldValue",
+    "value" : "{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = \"ADAPTIVE_CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = \"APPROVAL_REQUEST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = \"CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = \"FILE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = \"LIST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = \"MULTICHOICE_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = \"QUESTION_ABORTED\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = \"RATING_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = \"RECORDING_AVAILABLE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = \"REPLY\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = \"SYSTEM\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = \"TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = \"TEXT_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = \"WHATS_APP_TEMPLATE\")}"
+  }, {
+    "name" : "newValue",
+    "value" : "{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = \"ADAPTIVE_CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = \"APPROVAL_REQUEST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = \"CARD\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = \"FILE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = \"LIST\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = \"MULTICHOICE_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = \"QUESTION_ABORTED\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = \"RATING_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = \"RECORDING_AVAILABLE\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = \"REPLY\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.StreamingTextMessageData.class, name = \"STREAMING_TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = \"SYSTEM\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = \"TEXT\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = \"TEXT_QUESTION\"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = \"WHATS_APP_TEMPLATE\")}"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.MessageData"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "MessageData"
+  }, {
+    "name" : "elementKind",
+    "value" : "interface"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.returnTypeChanged",
+  "old" : "method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.ThinkingIndicatorParams::getThinkingInputMode()",
+  "new" : "method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.ThinkingIndicatorParams::getThinkingInputMode()",
+  "name" : "return type changed",
+  "description" : "The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : null,
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "POTENTIALLY_BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.ThinkingIndicatorParams"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ThinkingIndicatorParams"
+  }, {
+    "name" : "methodName",
+    "value" : "getThinkingInputMode"
+  }, {
+    "name" : "elementKind",
+    "value" : "method"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.parameterTypeChanged",
+  "old" : "parameter void com.unblu.webapi.model.v4.ThinkingIndicatorParams::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)",
+  "new" : "parameter void com.unblu.webapi.model.v4.ThinkingIndicatorParams::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)",
+  "name" : "parameter type changed",
+  "description" : "The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : "A changed parameter type means the call no longer compiles.",
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.ThinkingIndicatorParams"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ThinkingIndicatorParams"
+  }, {
+    "name" : "methodName",
+    "value" : "setThinkingInputMode"
+  }, {
+    "name" : "parameterIndex",
+    "value" : "0"
+  }, {
+    "name" : "elementKind",
+    "value" : "parameter"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+}, {
+  "code" : "java.method.parameterTypeChanged",
+  "old" : "parameter com.unblu.webapi.model.v4.ThinkingIndicatorParams com.unblu.webapi.model.v4.ThinkingIndicatorParams::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)",
+  "new" : "parameter com.unblu.webapi.model.v4.ThinkingIndicatorParams com.unblu.webapi.model.v4.ThinkingIndicatorParams::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)",
+  "name" : "parameter type changed",
+  "description" : "The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.",
+  "criticality" : "error",
+  "justification" : "A changed parameter type means the call no longer compiles.",
+  "classification" : [ {
+    "compatibility" : "SOURCE",
+    "severity" : "BREAKING"
+  }, {
+    "compatibility" : "BINARY",
+    "severity" : "BREAKING"
+  } ],
+  "attachments" : [ {
+    "name" : "oldType",
+    "value" : "com.unblu.webapi.model.v4.EThinkingInputMode"
+  }, {
+    "name" : "newType",
+    "value" : "com.unblu.webapi.model.v4.EBotTurnInputMode"
+  }, {
+    "name" : "package",
+    "value" : "com.unblu.webapi.model.v4"
+  }, {
+    "name" : "classQualifiedName",
+    "value" : "com.unblu.webapi.model.v4.ThinkingIndicatorParams"
+  }, {
+    "name" : "classSimpleName",
+    "value" : "ThinkingIndicatorParams"
+  }, {
+    "name" : "methodName",
+    "value" : "thinkingInputMode"
+  }, {
+    "name" : "parameterIndex",
+    "value" : "0"
+  }, {
+    "name" : "elementKind",
+    "value" : "parameter"
+  }, {
+    "name" : "oldArchive",
+    "value" : "models-v4-8.44.2.jar"
+  }, {
+    "name" : "oldArchiveRole",
+    "value" : "supplementary"
+  }, {
+    "name" : "newArchive",
+    "value" : "models-v4-8.45.2.jar"
+  }, {
+    "name" : "newArchiveRole",
+    "value" : "supplementary"
+  } ]
+} ]

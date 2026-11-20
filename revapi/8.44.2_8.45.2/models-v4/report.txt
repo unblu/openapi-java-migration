@@ -1,0 +1,105 @@
+Analysis results
+----------------
+
+Old API: models-v4-8.44.2.jar
+New API: models-v4-8.45.2.jar
+old: interface com.unblu.webapi.model.v4.AnalyticsWidgetData
+new: interface com.unblu.webapi.model.v4.AnalyticsWidgetData
+java.annotation.attributeValueChanged: Attribute 'value' of annotation 'com.fasterxml.jackson.annotation.JsonSubTypes' changed value from '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = "AVG_HANDLING_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = "AVG_RESERVATION_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = "AVG_WAITING_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = "CALLS_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = "COLLABORATION_LAYERS_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = "CONVERSATIONS_ENDED_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = "MESSAGES_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = "QUEUE_INTERACTION_COUNT")}' to '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgHandlingTimeAnalyticsWidgetData.class, name = "AVG_HANDLING_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgReservationTimeAnalyticsWidgetData.class, name = "AVG_RESERVATION_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AvgWaitingTimeAnalyticsWidgetData.class, name = "AVG_WAITING_TIME"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CallsCountAnalyticsWidgetData.class, name = "CALLS_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CollaborationLayersCountAnalyticsWidgetData.class, name = "COLLABORATION_LAYERS_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ConversationsEndedCountAnalyticsWidgetData.class, name = "CONVERSATIONS_ENDED_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MessagesCountAnalyticsWidgetData.class, name = "MESSAGES_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueEntriesCountAnalyticsWidgetData.class, name = "QUEUE_ENTRIES_COUNT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QueueInteractionCountAnalyticsWidgetData.class, name = "QUEUE_INTERACTION_COUNT")}'.
+BINARY: EQUIVALENT, SOURCE: EQUIVALENT, SEMANTIC: POTENTIALLY_BREAKING
+
+old: method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.AriaDialogBotData::getThinkingInputMode()
+new: method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.AriaDialogBotData::getThinkingInputMode()
+java.method.returnTypeChanged: The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+BINARY: BREAKING, SOURCE: POTENTIALLY_BREAKING
+
+old: parameter void com.unblu.webapi.model.v4.AriaDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter void com.unblu.webapi.model.v4.AriaDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: parameter com.unblu.webapi.model.v4.AriaDialogBotData com.unblu.webapi.model.v4.AriaDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter com.unblu.webapi.model.v4.AriaDialogBotData com.unblu.webapi.model.v4.AriaDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.CopilotDialogBotData::getThinkingInputMode()
+new: method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.CopilotDialogBotData::getThinkingInputMode()
+java.method.returnTypeChanged: The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+BINARY: BREAKING, SOURCE: POTENTIALLY_BREAKING
+
+old: parameter void com.unblu.webapi.model.v4.CopilotDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter void com.unblu.webapi.model.v4.CopilotDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: parameter com.unblu.webapi.model.v4.CopilotDialogBotData com.unblu.webapi.model.v4.CopilotDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter com.unblu.webapi.model.v4.CopilotDialogBotData com.unblu.webapi.model.v4.CopilotDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.CustomDialogBotData::getThinkingInputMode()
+new: method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.CustomDialogBotData::getThinkingInputMode()
+java.method.returnTypeChanged: The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+BINARY: BREAKING, SOURCE: POTENTIALLY_BREAKING
+
+old: parameter void com.unblu.webapi.model.v4.CustomDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter void com.unblu.webapi.model.v4.CustomDialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: parameter com.unblu.webapi.model.v4.CustomDialogBotData com.unblu.webapi.model.v4.CustomDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter com.unblu.webapi.model.v4.CustomDialogBotData com.unblu.webapi.model.v4.CustomDialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.DialogBotData::getThinkingInputMode()
+new: method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.DialogBotData::getThinkingInputMode()
+java.method.returnTypeChanged: The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+BINARY: BREAKING, SOURCE: POTENTIALLY_BREAKING
+
+old: parameter void com.unblu.webapi.model.v4.DialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter void com.unblu.webapi.model.v4.DialogBotData::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: parameter com.unblu.webapi.model.v4.DialogBotData com.unblu.webapi.model.v4.DialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter com.unblu.webapi.model.v4.DialogBotData com.unblu.webapi.model.v4.DialogBotData::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: enum com.unblu.webapi.model.v4.EThinkingInputMode
+new: <none>
+java.class.removed: Class was removed.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: interface com.unblu.webapi.model.v4.MessageData
+new: interface com.unblu.webapi.model.v4.MessageData
+java.annotation.attributeValueChanged: Attribute 'value' of annotation 'com.fasterxml.jackson.annotation.JsonSubTypes' changed value from '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = "ADAPTIVE_CARD"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = "APPROVAL_REQUEST"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = "CARD"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = "FILE"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = "LIST"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = "MULTICHOICE_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = "QUESTION_ABORTED"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = "RATING_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = "RECORDING_AVAILABLE"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = "REPLY"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = "SYSTEM"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = "TEXT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = "TEXT_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = "WHATS_APP_TEMPLATE")}' to '{@com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.AdaptiveCardMessageData.class, name = "ADAPTIVE_CARD"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ApprovalRequestMessageData.class, name = "APPROVAL_REQUEST"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.CardMessageData.class, name = "CARD"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.FileMessageData.class, name = "FILE"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ListMessageData.class, name = "LIST"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.MultichoiceQuestionMessageData.class, name = "MULTICHOICE_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.QuestionAbortedMessageData.class, name = "QUESTION_ABORTED"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RatingQuestionMessageData.class, name = "RATING_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.RecordingAvailableMessageData.class, name = "RECORDING_AVAILABLE"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.ReplyMessageData.class, name = "REPLY"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.StreamingTextMessageData.class, name = "STREAMING_TEXT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.SystemMessageData.class, name = "SYSTEM"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextMessageData.class, name = "TEXT"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.TextQuestionMessageData.class, name = "TEXT_QUESTION"), @com.fasterxml.jackson.annotation.JsonSubTypes.Type(value = com.unblu.webapi.model.v4.WhatsAppTemplateMessageData.class, name = "WHATS_APP_TEMPLATE")}'.
+BINARY: EQUIVALENT, SOURCE: EQUIVALENT, SEMANTIC: POTENTIALLY_BREAKING
+
+old: method com.unblu.webapi.model.v4.EThinkingInputMode com.unblu.webapi.model.v4.ThinkingIndicatorParams::getThinkingInputMode()
+new: method com.unblu.webapi.model.v4.EBotTurnInputMode com.unblu.webapi.model.v4.ThinkingIndicatorParams::getThinkingInputMode()
+java.method.returnTypeChanged: The return type changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to  'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+BINARY: BREAKING, SOURCE: POTENTIALLY_BREAKING
+
+old: parameter void com.unblu.webapi.model.v4.ThinkingIndicatorParams::setThinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter void com.unblu.webapi.model.v4.ThinkingIndicatorParams::setThinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
+old: parameter com.unblu.webapi.model.v4.ThinkingIndicatorParams com.unblu.webapi.model.v4.ThinkingIndicatorParams::thinkingInputMode(===com.unblu.webapi.model.v4.EThinkingInputMode===)
+new: parameter com.unblu.webapi.model.v4.ThinkingIndicatorParams com.unblu.webapi.model.v4.ThinkingIndicatorParams::thinkingInputMode(===com.unblu.webapi.model.v4.EBotTurnInputMode===)
+java.method.parameterTypeChanged: The type of the parameter changed from 'com.unblu.webapi.model.v4.EThinkingInputMode' to 'com.unblu.webapi.model.v4.EBotTurnInputMode'.
+A changed parameter type means the call no longer compiles.
+BINARY: BREAKING, SOURCE: BREAKING
+
